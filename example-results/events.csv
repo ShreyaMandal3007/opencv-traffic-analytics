@@ -1,0 +1,9 @@
+frame,seconds,track_id,direction
+82,3.28,0,right_to_left
+83,3.32,1,left_to_right
+131,5.24,2,right_to_left
+132,5.28,3,left_to_right
+186,7.44,4,right_to_left
+187,7.48,5,left_to_right
+241,9.64,6,right_to_left
+242,9.68,7,left_to_right
